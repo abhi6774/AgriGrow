@@ -2,6 +2,8 @@ FROM node:alpine
 
 WORKDIR /usr/local/app
 
+RUN apk add --no-cache openssl
+
 COPY . .
 
 EXPOSE 3020
